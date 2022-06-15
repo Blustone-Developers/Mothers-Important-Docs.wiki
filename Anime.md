@@ -61,3 +61,11 @@ m!sch [Card Name]
 m!animeme
 ```
     Permissions needed: None
+
+### Anime Quotes
+* Get some random anime Quotes for no reason at all! Just use:
+  
+```py 
+m!aniquote
+```
+    Permissions needed: None
