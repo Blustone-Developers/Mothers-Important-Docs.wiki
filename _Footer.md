@@ -1,0 +1,1 @@
+💌 Fun Fact! Mother Fox Use to Rick Roll People while she still had her Music Update in July 2022. ~  Due to Discord and Youtube's TOS her music commands were removed soon after.
