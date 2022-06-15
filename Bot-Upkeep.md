@@ -32,7 +32,7 @@ m!suggest [suggestion]
 ```
     Permissions needed: None
 
-### Suggestion
+### Bug Report
 * Feel like mother needs fixing? We would love to help, using her bug command is the best way for you to talk to us!
   
 ```py 
@@ -40,7 +40,7 @@ m!bug [bug report]
 ```
     Permissions needed: None
 
-### Suggestion
+### Credits
 * Have a look at who made, created, and tested mother fox!
   
 ```py 
