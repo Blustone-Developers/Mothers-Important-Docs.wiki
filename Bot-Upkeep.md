@@ -24,3 +24,33 @@ m!invite
 ```
     Permissions needed: None
 
+### Suggestion
+* Feel like mother needs an upgrade? We would love to help using her suggest command is the best way for you to talk to us!
+  
+```py 
+m!suggest [suggestion]
+```
+    Permissions needed: None
+
+### Suggestion
+* Feel like mother needs fixing? We would love to help, using her bug command is the best way for you to talk to us!
+  
+```py 
+m!bug [bug report]
+```
+    Permissions needed: None
+
+### Suggestion
+* Have a look at who made, created, and tested mother fox!
+  
+```py 
+m!credits
+```
+    Permissions needed: None
+
+### Documents Command
+* Need quick access to this page? This is the command for you!  
+```py 
+m!docs
+```
+    Permissions needed: None
