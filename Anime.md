@@ -1,5 +1,3 @@
-# Anime Commands
-
 Anime Commands are simple and easy to understand! But first you will need to know the Key for the Documentation:
 
 ```
