@@ -6,6 +6,7 @@ Fun Commands are simple and easy to understand! But first you will need to know 
 
 <> = Optional
 ```
+Mother has many Fun commands! So we putted a table of contents here! You could also just scroll but meh. `Work Smarter, Not Harder.`
 
 - Table of Contents
 	* [Random Fox](#RandomFox)
