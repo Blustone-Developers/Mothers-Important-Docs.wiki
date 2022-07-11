@@ -46,13 +46,14 @@ m!slvl disable
 
 ## Welcome and Goodbye System
 
+* This is for welcoming users to the server!
+
 ### Enable W&G system
 
 ```py 
 m!welset enable
 ```
     Permissions needed: Manage Server
-
 
 ### Disable W&G system
 
@@ -71,6 +72,7 @@ m!channel [channel name]
     Permissions needed: Manage Server
 
 ## Swear Stopper
+* Stop those pesky people swearing in your server! Use this plugin to affectively stop all swear words
 
 ### Enable S.S system
 
@@ -86,4 +88,20 @@ m!sweset disable
 ```
     Permissions needed: Manage Messages
 
+## Anti Phishing System <img src="https://cdn.discordapp.com/emojis/992254749304954931.png" height="40" width="48" align="center"> 
 
+* Stop the Phishing Links from being used and sent in server!
+
+### Enable A.S.P System
+
+```py
+m!scamset enable
+```
+  Permissions needed: Manage Messages
+
+### Disable A.S.P System
+
+```py
+m!scamset disable
+```
+  Permissions needed: Manage Messages
