@@ -7,7 +7,7 @@ Anime Commands are simple and easy to understand! But first you will need to kno
 ```
 
 ### Anime Search
-* Search for your favourite Animes from MyAnimeList. Mother will return the most popular Show/Movie with that Name. To use this command you need to do:
+* Search for your favorite Anime's from MyAnimeList. Mother will return the most popular Show/Movie with that Name. To use this command you need to do:
   
 ```py 
 m!anime [Anime Name]
@@ -15,14 +15,14 @@ m!anime [Anime Name]
     Permissions needed: None
 
 ### Character Search
-* Search for your Favourite Character with mothers Character search command. It collects your character from MyAnimeList to send to you! To use This command you need to do:
+* Search for your Favorite Character with mothers Character search command. It collects your character from MyAnimeList to send to you! To use This command you need to do:
 ```py
  m!charsch [Name]
 ```
     Permissions needed: None
 
 ### Anime News
-* Collect the latest news on new animes coming out at any time! This command collects the information from MyAnimeList. To use this command please do the following: 
+* Collect the latest news on new anime's coming out at any time! This command collects the information from MyAnimeList. To use this command please do the following: 
 ```py
  m!aninews 
 ```
@@ -45,7 +45,7 @@ m!random
     Permissions needed: None
 
 ### Search Yu-Gi-Oh Card
-* Search for a Yu-gi-oh Card! Goodluck Finding them lmao. Have some fun using this command:
+* Search for a Yu-gi-oh Card! Good luck finding them lmao. Have some fun using this command:
   
 ```py 
 m!sch [Card Name]
